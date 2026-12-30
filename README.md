@@ -1,5 +1,7 @@
 # Cisco Meraki Client VPN
 
+[**Meraki 02 · Group Policy & Traffic Shaping →**](https://github.com/AldrinRivaldo/cisco-meraki-group-policy-traffic-shaping)
+
 **Remote access · Windows built-in VPN · L2TP/IPsec**
 
 During an IT infrastructure internship, I configured Cisco Meraki Client VPN and tested the connection from Windows. The Windows client showed **Connected** after **6 minutes 36 seconds** of session time and recorded traffic in both directions.
